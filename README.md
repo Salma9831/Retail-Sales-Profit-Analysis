@@ -65,6 +65,10 @@ Sales performance across different shipping modes:
 - Phones
 - Other product subcategories.
 
+ 📸 Dashboard Preview
+
+The following image provides a preview of my interactive Retail Sales & Profit Analysis Dashboard, developed using Microsoft Power BI.
+
 ## 💡 Key Learning Outcomes
 
 Through this project, I gained practical experience in:
